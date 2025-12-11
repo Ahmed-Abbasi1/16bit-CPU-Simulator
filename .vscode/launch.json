@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run CPU Simulator (Debug)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/Debug/CPUSimulator.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/Debug",
+            "environment": [],
+            "console": "externalTerminal",
+            "preLaunchTask": "Build CPU Simulator (x86 Debug)"
+        },
+        {
+            "name": "Run CPU Simulator (No Build)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/Debug/CPUSimulator.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/Debug",
+            "environment": [],
+            "console": "externalTerminal"
+        }
+    ]
+}
